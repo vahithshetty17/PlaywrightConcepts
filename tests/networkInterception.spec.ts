@@ -1,3 +1,12 @@
+/*
+  Best way to answer in an interview
+You can say:
+
+"Playwright provides three important methods for handling network requests. route.continue() allows the original request to 
+reach the backend, route.fulfill() intercepts the request and returns a mocked response, 
+and route.abort() blocks the request completely. I use these methods for monitoring API calls,
+ mocking backend responses, and testing network failure scenarios."
+*/
 import { test, expect } from "@playwright/test";
 
 test("Network Interception-fullfill", async ({ page }) => {
@@ -256,3 +265,16 @@ test("Network Interception-continue", async ({ page }) => {
         await page.pause()
         
 })
+
+/*
+//await page.route("****", async (route) => {
+
+    await route.continue({
+        headers: {
+            ...route.request().headers(),
+            "x-test-environment": "qa"
+        }
+    });
+
+});
+*/
