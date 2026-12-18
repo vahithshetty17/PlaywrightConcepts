@@ -1,0 +1,6 @@
+<testsuites id="" name="" tests="1" failures="0" skipped="0" errors="0" time="10.894769">
+<testsuite name="CompareScreenshotanddetectUIChanges.spec.ts" timestamp="2026-11-26T07:31:38.023Z" hostname="chromium" tests="1" failures="0" skipped="0" time="9.696" errors="0">
+<testcase name="CRM test" classname="CompareScreenshotanddetectUIChanges.spec.ts" time="9.696">
+</testcase>
+</testsuite>
+</testsuites>

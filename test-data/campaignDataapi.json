@@ -1,0 +1,38 @@
+{
+    "campaignPayload":{
+    "description": "",
+    "expectedPeriod": null,
+    "expectedPeriodType": "",
+    "expectedRevenue": null,
+    "expectedCurrencyId": null,
+    "budgetCost": null,
+    "budgetCurrencyId": null,
+    "actualCost": null,
+    "actualCurrencyId": null,
+    "statusId": "609",
+    "typeId": "39",
+    "endDate": 0,
+    "startDate": 0,
+    "ownerId": "9720",
+    "name": "test Mad Max"
+    },
+    "UpdateCampaignPayload":{
+    "description": "",
+    "expectedPeriod": 0,
+    "expectedPeriodType": "",
+    "expectedRevenue": 0,
+    "expectedCurrencyId": 0,
+    "budgetCost": 0,
+    "budgetCurrencyId": 0,
+    "actualCost": 0,
+    "actualCurrencyId": 0,
+    "statusId": "610",
+    "typeId": "613",
+    "endDate": "1970-01-01",
+    "startDate": "1970-01-01",
+    "ownerId": "9720",
+    "name": "Updated Campaign Name"
+    }
+
+
+}

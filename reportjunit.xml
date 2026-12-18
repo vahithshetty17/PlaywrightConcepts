@@ -1,0 +1,44 @@
+<testsuites id="" name="" tests="9" failures="0" skipped="0" errors="0" time="16.073055">
+<testsuite name="allureReports.spec.ts" timestamp="2026-11-17T16:07:21.036Z" hostname="chromium" tests="1" failures="0" skipped="0" time="5.312" errors="0">
+<testcase name="Allure Report" classname="allureReports.spec.ts" time="5.312">
+</testcase>
+</testsuite>
+<testsuite name="DifferentTypesOfReport.spec.ts" timestamp="2026-11-17T16:07:21.036Z" hostname="chromium" tests="4" failures="0" skipped="0" time="13.599" errors="0">
+<testcase name="Types of reports 1" classname="DifferentTypesOfReport.spec.ts" time="5.174">
+<system-out>
+<![CDATA[HUI
+]]>
+</system-out>
+</testcase>
+<testcase name="Types of reports 2" classname="DifferentTypesOfReport.spec.ts" time="2.979">
+<system-out>
+<![CDATA[Clickworker Workplace
+]]>
+</system-out>
+</testcase>
+<testcase name="Types of reports 3" classname="DifferentTypesOfReport.spec.ts" time="3.12">
+<system-out>
+<![CDATA[OrangeHRM
+]]>
+</system-out>
+</testcase>
+<testcase name="Tyoes of report 4" classname="DifferentTypesOfReport.spec.ts" time="2.326">
+<system-out>
+<![CDATA[Jira
+]]>
+</system-out>
+</testcase>
+</testsuite>
+<testsuite name="encryptDecryptRevison.spec.ts" timestamp="2026-11-17T16:07:21.036Z" hostname="chromium" tests="2" failures="0" skipped="0" time="3.831" errors="0">
+<testcase name="Encrypt &amp; Decrypt Revision" classname="encryptDecryptRevison.spec.ts" time="2.675">
+</testcase>
+<testcase name="Another method" classname="encryptDecryptRevison.spec.ts" time="1.156">
+</testcase>
+</testsuite>
+<testsuite name="example.spec.ts" timestamp="2026-11-17T16:07:21.036Z" hostname="chromium" tests="2" failures="0" skipped="0" time="3.716" errors="0">
+<testcase name="has title" classname="example.spec.ts" time="2.361">
+</testcase>
+<testcase name="get started link" classname="example.spec.ts" time="1.355">
+</testcase>
+</testsuite>
+</testsuites>

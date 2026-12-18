@@ -1,0 +1,30 @@
+{
+  "name": "playwrightrevsion",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test_dev_cmd": "cross-env set TEST_ENV=dev&& npx playwright test tests/MultipleEnv.spec.ts --headed",
+    "test_qa_cmd": "cross-env set TEST_ENV=qa&& npx playwright test tests/MultipleEnv.spec.ts --headed",
+    "test_dev_powershell": "cross-env $env:TEST_ENV='dev' npx playwright test tests/MultipleEnv.spec.ts --headed",
+    "test_qa_powershell": "cross-env $env:TEST_ENV='qa' npx playwright test tests/MultipleEnv.spec.ts --headed"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "devDependencies": {
+    "@playwright/test": "^1.65.1",
+    "@types/crypto-js": "^4.2.2",
+    "@types/node": "^26.6.6",
+    "allure-playwright": "^3.14.0",
+    "typescript": "^7.0.2"
+  },
+  "dependencies": {
+    "allure": "^3.14.2",
+    "cross-env": "^10.1.0",
+    "crypto-js": "^4.2.0",
+    "csv-parse": "^7.0.3",
+    "dotenv": "^18.0.10"
+  }
+}

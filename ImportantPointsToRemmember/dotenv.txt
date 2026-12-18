@@ -1,0 +1,16 @@
+dotenv.config({
+    path: [
+        "./env-files/.env.encryptedValues",
+        path.resolve('env-files', '.env.encryptedValues'),
+        `./env-files/.env.${process.env.TEST_ENV}`,
+        process.env.TEST_ENV
+            ? `./env-files/.env.${process.env.TEST_ENV}`
+            : './env-files/.env.qa'
+    ]
+});
+
+
+trace
+
+npx playwright test --trace-on
+npx playwright test show-trace with trace.zip //zipfile

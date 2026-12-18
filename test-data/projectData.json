@@ -1,0 +1,20 @@
+{
+    "ProjectPayload":{
+    "distributionType": "HUI",
+    "reason": "",
+    "projectDescription": "",
+    "reviewTypeId": "21,11,9,18,10,26,15,14,20,1,17,8,24,13,5,2,3,4,25,6,7,23,22,12,19,27,16",
+    "projectOwnerId": "d25d92b9-dd95-11f1-a777-0afff95630c3",
+    "clientId": "e0aade5f-e3fc-11f1-b1c0-0affce67dd61",
+    "endDate": "2026-11-30",
+    "startDate": "2026-11-01",
+    "projectName": "Post API 9",
+    "microjobTimeout": 1,
+    "projectId": 0,
+    "projectManagerId": "d25d92b9-dd95-11f1-a777-0afff95630c3",
+    "updatedBy": "d1d5e535-ef78-11f0-a0d1-022f3517f97b",
+    "getAccessKey": "",
+    "postAccessKey": ""
+}
+    
+}
